@@ -1,0 +1,29 @@
+I’ve been continuing to explore the theme of personal data sovereignty through my **DN project** — short for *DownloadNet* or *DiskerNet*. At its core, DN is a browser controller: a lightweight harness that records your browsing locally. Everything you view — every article, page, or document — is automatically saved to disk and indexed for search. You can query it like a personal internet, or simply browse it alphabetically. It’s the simplest possible way to reclaim your own digital trail.
+
+Technically, DN runs a small local server that performs the indexing and archiving, while the interface appears in your browser as a control panel or dashboard. It’s a hybrid: part local web app, part browser extension. The key is that all data lives with you — on your own drive, in plain form. There’s no dependency on remote infrastructure.
+
+I see this not as nostalgia for “offline computing,” but as a pragmatic response to how the web has centralized. Your browsing history, your research, your creative wandering — all that context is lost to corporate silos or vanishes into oblivion. DN treats your browsing as *your corpus*, a personal data layer you can search, annotate, and share.
+
+That last word — *share* — opens the next stage of the project. Beyond personal archiving, I want DN to support curated, thematic collections: little web libraries that reflect how real people explore knowledge. You might create an archive for a field you’re studying, or for a topic like “urban farming” or “machine learning for climate.” Each archive becomes a living search engine tailored to your experience. And, crucially, you can choose to publish it.
+
+Publishing in this context doesn’t mean uploading to some platform. It means serving it yourself. With tunneling technologies — Cloudflare, Tor, Ngrok, take your pick — anyone can publish from a personal device to the open web. Your curated archive becomes a small, autonomous site: still yours, but available to others. You can federate with peers or form collective indexes around shared topics. Imagine a handful of researchers in marine biology pooling their archives into a common search layer — a federated micro–library of expertise.
+
+DN also introduces a format for **web bundles**: self-contained archives of interlinked pages you can send as a single file. Instead of bookmarks, you can send someone an *interactive slice of the web* — a snapshot of your exploration they can browse offline. It’s like mailing a miniature website, complete with its context preserved.
+
+All of this overlaps conceptually with what the muni.town article, [*“Personal Data Storage Is an Idea Whose Time Has Come,”*](https://blog.muni.town/personal-data-storage-idea/) describes. That piece tracks the lineage from *Solid* and *Opera Unite* to *AT Protocol* and data cooperatives — institutions governed by people rather than corporations. I agree wholeheartedly with that trajectory. My contribution comes from another angle: *the individual tooling layer.* DiskerNet exists at the user edge — the part of the web where you still have your hands on the data itself.
+
+If Solid is an architectural specification, DiskerNet is a field experiment. Rather than designing an ideal system up front, it starts from use. The software is intentionally minimal, built to evolve through adoption rather than decree. I call this a **user-led development model**. You don’t launch a protocol and hope people build on it; you give people a working tool and let standards emerge around what proves useful. It’s a pragmatic inversion of the usual order.
+
+That’s not a criticism of Solid — I see it as complementary. In fact, DiskerNet could feed into that ecosystem naturally. Nothing says DN archives couldn’t be hosted by the kinds of *data credit unions* muni.town envisions. The local-first model simply ensures that you own the first copy and can decide what, when, and how to share. The institutional layer can then handle durability, federation, and trust.
+
+There’s also a philosophical difference worth articulating. Many web reform movements begin with the question: *How can we make data portable across systems?* DiskerNet begins with: *How can I hold my own data first?* Portability and interoperability are downstream of possession. Once people truly have their own copies — searchable, tangible, navigable — the incentive to cooperate follows naturally.
+
+This isn’t theoretical. DN already crawls your browsing in real time, including authenticated or access-controlled pages you legitimately view — academic papers, paid journals, internal dashboards. You can choose to archive and index them privately, or share them within a trusted group. It’s a direct extension of what you already do in a browser, only made durable and searchable.
+
+In a way, DiskerNet is about *remembering the web locally*. It’s an attempt to turn the browser back into a real instrument — not just a terminal for other people’s servers, but a tool for thinking, organizing, and preserving knowledge. And from that base, you can begin to share in more meaningful, federated ways.
+
+For me, that’s the more credible path toward a user-sovereign internet: incremental, user-driven, and grounded in tools people can actually use. It’s not about replacing Solid or AT or any protocol-first effort — it’s about giving those ideas something to stand on. The machinery of sovereignty begins with a folder on your disk.
+
+So yes, I think the muni.town article is right: the time for personal data storage has come. But for it to stay, we need not just new institutions — we need *habits*. We need everyday tools that make the principle real. DiskerNet is one such attempt.
+
+A web that remembers locally. A web where the index lives beside the mind that made it. A user-led web.
