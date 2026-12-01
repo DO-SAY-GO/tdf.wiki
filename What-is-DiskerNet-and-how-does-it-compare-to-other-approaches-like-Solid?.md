@@ -1,3 +1,5 @@
+Current TDF: Tree Grower costs $60 every two years for up to three activations; Tree Player is free. [Buy Tree Grower](https://trees.dosaygo.com/go/gh-tdf-docs?to=buy). This page describes the legacy DownloadNet project.
+
 I’ve been continuing to explore the theme of personal data sovereignty through my **DN project** — short for *DownloadNet* or *DiskerNet*. At its core, DN is a browser controller: a lightweight harness that records your browsing locally. Everything you view — every article, page, or document — is automatically saved to disk and indexed for search. You can query it like a personal internet, or simply browse it alphabetically. It’s the simplest possible way to reclaim your own digital trail.
 
 Technically, DN runs a small local server that performs the indexing and archiving, while the interface appears in your browser as a control panel or dashboard. It’s a hybrid: part local web app, part browser extension. The key is that all data lives with you — on your own drive, in plain form. There’s no dependency on remote infrastructure.
